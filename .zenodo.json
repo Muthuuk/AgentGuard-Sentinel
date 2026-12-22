@@ -1,0 +1,10 @@
+{
+  "title": "AgentGuard-Sentinel: a plain-language safety check for AI agents (research prototype)",
+  "description": "An open-source browser app for people who approve, buy or look after AI agents. It scores the ten OWASP risks for agentic applications, reviews each permission, finds powers that are safe alone but harmful together, and produces one action plan. Fixed rules can raise a result but never lower it. All checking happens on the user's own device.",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "MIT",
+  "creators": [{ "name": "Ramachandran, Muthu", "orcid": "0000-0002-5303-3100" }],
+  "keywords": ["AI agents", "agentic AI", "AI security", "cybersecurity", "least privilege", "prompt injection", "V-EGRCSPbyD"],
+  "related_identifiers": [{ "identifier": "https://github.com/Muthuuk/AgentGuard-Sentinel", "relation": "isSupplementTo", "scheme": "url" }]
+}

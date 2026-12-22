@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "AgentGuard-Sentinel: a plain-language safety check for AI agents"
+version: 0.1.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/Muthuuk/AgentGuard-Sentinel"
+authors:
+  - family-names: Ramachandran
+    given-names: Muthu
+    orcid: "https://orcid.org/0000-0002-5303-3100"
+keywords:
+  - AI agents
+  - agentic AI
+  - AI security
+  - cybersecurity
+  - least privilege
+  - prompt injection
+  - V-EGRCSPbyD

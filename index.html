@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Security policy: this page may contact only the visit counter. Typed text has nowhere else to go. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://muthu-ai-apps.goatcounter.com; connect-src https://muthu-ai-apps.goatcounter.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>AgentGuard-Sentinel - is your AI agent safe to use?</title>
+<meta name="description" content="A free check for managers: what could go wrong with an AI agent, which powers to remove, and what to fix first. Research prototype.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+  <div class="card">
+    <h2 id="consentTitle">Before you start</h2>
+    <p><b>AgentGuard-Sentinel is a research prototype</b> for teaching and evaluation.</p>
+    <ul>
+      <li>It is not a security test, a certificate or legal advice.</li>
+      <li>What you type stays in this browser tab. It is not saved or sent anywhere.</li>
+      <li>Describe your agent in general terms. <b>Do not enter passwords or personal details.</b></li>
+    </ul>
+    <label class="check"><input type="checkbox" id="consentOk"> I understand and want to continue.</label>
+    <div class="row"><button class="btn3d" id="consentGo" type="button" disabled>Continue</button></div>
+  </div>
+</div>
+<header class="top">
+  <div class="brand">
+    <div class="cube-wrap" aria-hidden="true"><div class="cube"><span class="f1">Agent</span><span class="f2">Guard</span><span class="f3">Risk</span><span class="f4">Power</span><span class="f5">Chain</span><span class="f6">Plan</span></div></div>
+    <div><h1>AgentGuard-Sentinel</h1><p>If your AI agent is tricked or makes a mistake, how bad could it get?</p></div>
+  </div>
+  <nav class="top-actions" aria-label="Main actions">
+    <button class="btn3d gold" id="btnTour" type="button" data-count="tour">▶ Guided tour</button>
+    <a class="btn3d light" href="guide.html" data-count="guide">User guide</a>
+    <button class="btn3d light" id="btnReport" type="button" data-count="report-top">Download report</button>
+  </nav>
+</header>
+<div class="banner" role="note"><b>Research prototype.</b> Results depend on your answers and are not a security test or certificate.</div>
+<main class="layout">
+  <section aria-label="Tools"><div class="tiles" id="tiles"></div><div id="panel"></div></section>
+  <aside class="trace card" aria-label="What the agents did">
+    <h2>What the agents did</h2>
+    <p class="hint">Each step the app's own agents take, newest first.</p>
+    <ul class="trace-list" id="trace"></ul>
+  </aside>
+</main>
+<div class="tour hidden" id="tour" role="dialog" aria-label="Guided tour"></div>
+<footer class="foot">AgentGuard-Sentinel v0.1.0 · Prof Muthu Ramachandran · Free and open source (MIT licence) · <a href="https://github.com/Muthuuk/AgentGuard-Sentinel">Code on GitHub</a></footer>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/knowledge.js"></script>
+<script src="js/agents.js"></script>
+<script src="js/app.js"></script>
+<script src="js/page.js"></script>
+<script data-goatcounter="https://muthu-ai-apps.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
