@@ -79,10 +79,10 @@ fs.readdirSync(path.join(__dirname, "../js")).forEach((f) => {
 });
 ["index.html", "guide.html"].forEach((f) => assert.ok(fs.readFileSync(path.join(__dirname, "..", f), "utf8").includes("Content-Security-Policy")));
 
-// The tour video and its cover picture are stored in the app, not on another website.
+// Both videos and their cover pictures are stored in the app, not on another website.
 const page = fs.readFileSync(path.join(__dirname, "../index.html"), "utf8");
 const media = [...page.matchAll(/(?:<source src|poster)="([^"]+)"/g)].map((m) => m[1]);
-assert.strictEqual(media.length, 2);
+assert.strictEqual(media.length, 4);
 media.forEach((f) => assert.ok(fs.existsSync(path.join(__dirname, "..", f)), f));
 
 // The version is the same everywhere it is written.
