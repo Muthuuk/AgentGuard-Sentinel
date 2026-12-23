@@ -192,3 +192,8 @@ input:focus-visible, select:focus-visible, .tile:focus-visible, summary:focus-vi
   table.stack tr { border: 1px solid #C9D1DA; border-radius: 10px; margin-bottom: 12px; padding: 6px 8px; }
   table.stack td { border: none; padding: 4px; }
 }
+/* Guided-tour video at the top of the page */
+.tour-video { max-width: 820px; margin: 14px auto 0; padding: 10px 14px; border: 1px solid #C9D1DA; border-radius: 10px; background: #fff; }
+.tour-video summary { margin: 0; }
+.tour-video video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: 10px; border-radius: 8px; background: #1B2E4B; }
+@media (max-width: 860px) { .tour-video { margin-left: 14px; margin-right: 14px; } }
