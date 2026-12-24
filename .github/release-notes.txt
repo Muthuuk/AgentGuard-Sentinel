@@ -1,9 +1,10 @@
-# Describe an agent, find its risks, and see what to fix first
+# Two videos added, and the first version with a Zenodo DOI
 AgentGuard-Sentinel is a plain-language safety check for people who approve, buy or look after AI agents.
-- Describe an agent, or load one of five made-up examples.
-- What could go wrong: the ten OWASP risks for AI agents, scored with reasons.
-- Permission check: keep, narrow, add approval or remove.
-- Dangerous combinations: powers that are safe alone but harmful together.
-- Action plan and a report to download.
+New in this version:
+- A narrated guided tour of the app, with captions.
+- A three-minute explainer video, "What is AI for cybersecurity?", with captions.
+- Both videos are stored in the app itself, so they play on workplace networks that block video sites.
+- The app is live at https://agentguard-sentinel.onrender.com
+The checks themselves are unchanged from v0.1.0: the ten OWASP risks for AI agents, the permission check, dangerous combinations, the action plan and the report.
 Everything is checked in the browser, and what is typed is not saved or sent. Fixed rules can raise a result but never lower it.
 Research prototype. Scores have not yet been compared with experts' ratings. Not a security test, certificate or legal advice.
