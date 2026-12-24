@@ -1,5 +1,8 @@
 # AgentGuard-Sentinel
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25584962.svg)](https://doi.org/10.5281/zenodo.25584962)  
+Live app: https://agentguard-sentinel.onrender.com
+
 **If your AI agent is tricked or makes a mistake, how bad could it get, and what should you change first?**
 
 AgentGuard-Sentinel is a free check for people who approve, buy or look after AI agents: AI programs that can act, not only answer. You describe the agent, and the app shows what could go wrong, which powers to remove, and what to fix first.
